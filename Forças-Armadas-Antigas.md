@@ -4,7 +4,9 @@ A fuga de intelectuais de seus centros de estudo
 
 Conflitos Babilônicos
 
-Roma e o coliseu seriam uma espécie de prisão e inferno
+Conflitos Gregos(Esparta,Tróia, Atenas) e Romanos 
+
+Roma e o coliseu seriam uma espécie de prisão e inferno(inferno/império)
 
 Coliseu e a História da Marinha
 
