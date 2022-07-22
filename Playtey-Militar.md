@@ -1,6 +1,10 @@
-A reprojeção em um jogo fisico das maiores batalhas militares já existentes.
+A reprojeção em um jogo físico das maiores batalhas militares já existentes.
 
 Campo
+
+História
+
+ideais
 
 equipe/Time
 
@@ -8,8 +12,6 @@ armas e o seu tipo
 
 acessórios
 
-Regras
-
-ideais
+Regras: Pontuação perdida quando "morre"
 
 premiações
